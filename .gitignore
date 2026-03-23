@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+transformation_audit.json
+
+# Generated Artifacts
+*_openapi.yaml
+*_main.py
+migration_script.py
+uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db

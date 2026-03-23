@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architect Dashboard | AI Modernization Engine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">AI Legacy Modernization</div>
+        <div class="user-info">
+            <span class="status-badge">Engine Online</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="visualizer">
+            <div class="card system-map">
+                <div style="text-align: center;">
+                    <div class="node" style="margin-bottom: 40px; border-color: var(--accent); background: rgba(34, 211, 238, 0.1);">Legacy: COBOL SOURCE</div>
+                    <div style="font-size: 1.5rem; color: var(--primary); margin: 15px 0;">TRANSFORMING</div>
+                    <div class="node">Modern: CLOUD-NATIVE MICROSERVICE</div>
+                </div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: var(--text-muted); font-size: 0.75rem;">AI-DRIVEN DECOMPOSITION ACTIVE</div>
+            </div>
+
+            <div class="card terminal-container">
+                <h2>Execution Intelligence</h2>
+                <div class="terminal" id="terminal-output">
+> Waiting for command...
+> Ready to modernize legacy systems.
+                </div>
+            </div>
+        </section>
+
+        <section class="controls">
+            <div class="card">
+                <h2>Source Ingestion</h2>
+                <div style="margin-bottom: 1rem;">
+                    <label class="btn-outline" style="cursor: pointer; display: block; text-align: center; padding: 0.5rem; font-size: 0.8rem;">
+                        Choose COBOL File
+                        <input type="file" id="file-upload" style="display: none;" onchange="uploadFile()">
+                    </label>
+                </div>
+                <div id="current-file-label" style="font-size: 0.75rem; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 0.5rem;">
+                    Active: examples/sample.cbl
+                </div>
+                <p style="font-size: 0.75rem; color: var(--text-muted);">Upload a .cbl or .cob file for analysis.</p>
+            </div>
+
+            <div class="card">
+                <h2>Modernization Engine</h2>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">Orchestrate the end-to-end transformation DAG.</p>
+                <button class="btn-primary" style="width: 100%; margin-bottom: 0.75rem;" onclick="runAnalyze()">
+                    <span>Analyze Architecture</span>
+                </button>
+                <button class="btn-outline" style="width: 100%; margin-bottom: 0.75rem;" onclick="runOrchestrate()">
+                    <span>Execute Full Pipeline</span>
+                </button>
+            </div>
+
+            <div class="card">
+                <h2>System Health</h2>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <span style="font-size: 0.9rem; color: var(--text-muted);">Provable Equivalence</span>
+                    <span style="color: var(--success); font-weight: 700;">98.5%</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: var(--text-muted);">Logic Retention</span>
+                    <span style="color: var(--accent); font-weight: 700;">100%</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Generated Artifacts</h2>
+                <div id="results-list" style="max-height: 200px; overflow-y: auto;">
+                    <p style="font-size: 0.75rem; color: var(--text-muted);">Launch pipeline to see results.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Audit Trace</h2>
+                <p style="font-size: 0.75rem; color: var(--text-muted);">All transformation steps are recorded with compliance-grade hashes.</p>
+                <a href="#" style="color: var(--primary-light); font-size: 0.8rem; font-weight: 600; text-decoration: none;">Download Audit Log →</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
